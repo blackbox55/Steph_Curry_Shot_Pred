@@ -196,7 +196,7 @@ Apply sequence models
 └── requirements.txt
 
 
-(Adjust to match your repo.)
+
 
 👤 Author
 
